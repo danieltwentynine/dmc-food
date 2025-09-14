@@ -1,4 +1,3 @@
-import localData from '../api.json'
 
 export type ApiCardapio = {
   foto: string
@@ -28,8 +27,8 @@ export async function fetchRestaurants(): Promise<ApiRestaurant[]> {
     if (!res.ok) throw new Error('Falha ao buscar restaurantes')
     return (await res.json()) as ApiRestaurant[]
   } catch (e) {
-    console.warn('Usando fallback local api.json por erro na API remota:', e)
-    return (localData as unknown) as ApiRestaurant[]
+    // Propaga o erro para que a UI trate adequadamente, sem usar mocks locais
+    throw e
   }
 }
 
