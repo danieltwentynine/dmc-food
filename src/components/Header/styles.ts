@@ -1,29 +1,27 @@
 import styled from "styled-components";
 import { cores } from "../../styles";
-import fundoHero from "../../assets/images/fundoHero.svg";
 
-export const HeaderHero = styled.header`
-    height: 384px;
-    background-color: ${cores.bege};
-    background-image: url(${fundoHero});
-    background-repeat: repeat;
-    background-position: center;
-    display: flex;
-    align-items: center;
+export const Imagem = styled.div`
+  width: 100%;
+  height: 384px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 80px;
 `;
 
 export const Logo = styled.img`
-    width: 125px;
-    display: block;
-    margin: 0 auto 120px;
+  max-width: 100%;
+  height: auto;
 `;
 
-export const Title = styled.h1`
-    font-size: 36px;
-    line-height: 1.2;
-    font-weight: 700;
-    color: ${cores.rose};
-    text-align: center;
-    max-width: 740px;
-    margin: 0 auto;
+export const TextHeader = styled.p`
+  font-weight: bold;
+  font-size: 36px;
+  line-height: 100%;
+  color: ${cores.rose};
+  margin-top: 138px;
+  max-width: 550px;
+  text-align: center;
 `;

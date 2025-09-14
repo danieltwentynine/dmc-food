@@ -1,21 +1,21 @@
-import { GlobalCss } from './styles'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import { CartProvider } from './contexts/CartContext'
-import Home from './pages/Home'
-import RestaurantPage from './pages/Restaurante'
+import { Provider } from "react-redux";
+import { BrowserRouter } from "react-router-dom";
+import { GlobalCss } from "./styles";
+import Rotas from "./routes";
+import "./fonts.css";
+import { store } from "./store";
 
 function App() {
   return (
-    <CartProvider>
-      <BrowserRouter>
-        <GlobalCss />
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/restaurante/:id" element={<RestaurantPage />} />
-        </Routes>
-      </BrowserRouter>
-    </CartProvider>
-  )
+    <>
+      <Provider store={store}>
+        <BrowserRouter>
+          <GlobalCss />
+          <Rotas />
+        </BrowserRouter>
+      </Provider>
+    </>
+  );
 }
 
-export default App
+export default App;

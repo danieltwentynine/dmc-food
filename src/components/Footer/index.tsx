@@ -1,31 +1,35 @@
-import { FooterWrapper, Logo, SocialList, SocialItem, Disclaimer } from './styles'
-import logo from '../../assets/images/logoEfood.svg'
-import instagram from '../../assets/images/instagram.svg'
-import facebook from '../../assets/images/facebook.svg'
-import twitter from '../../assets/images/twitter.svg'
+import { ContainerFooter, Logo, ListLogos, TextFooter } from "./styles";
+import logo from "../../assets/images/logoEfood.svg";
+import instagramLogo from "../../assets/images/instagram.svg";
+import twitterLogo from "../../assets/images/twitter.svg";
+import facebookLogo from "../../assets/images/facebook.svg";
 
 const Footer = () => (
-  <FooterWrapper>
-    <div className="container">
-      <Logo src={logo} alt="efood" />
-      <SocialList>
-        <SocialItem>
-          <img src={instagram} alt="Instagram" />
-        </SocialItem>
-        <SocialItem>
-          <img src={facebook} alt="Facebook" />
-        </SocialItem>
-        <SocialItem>
-          <img src={twitter} alt="Twitter" />
-        </SocialItem>
-      </SocialList>
-      <Disclaimer>
-        A efood é uma plataforma para divulgação de estabelecimentos, a responsabilidade pela entrega, qualidade
-        dos produtos é toda do estabelecimento contratado.
-      </Disclaimer>
-    </div>
-  </FooterWrapper>
-)
+  <ContainerFooter>
+    <Logo src={logo} alt="Efood" />
+    <ListLogos>
+      <li>
+        <a href="#">
+          <img src={instagramLogo} alt="Instagram" />
+        </a>
+      </li>
+      <li id="twitter">
+        <a href="#">
+          <img src={twitterLogo} alt="twitter" />
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <img src={facebookLogo} alt="facebook" />
+        </a>
+      </li>
+    </ListLogos>
+    <TextFooter>
+      A efood é uma plataforma para divulgação de estabelecimentos, a
+      responsabilidade pela entrega, qualidade dos produtos é toda do
+      estabelecimento contratado.
+    </TextFooter>
+  </ContainerFooter>
+);
 
-export default Footer
-
+export default Footer;
